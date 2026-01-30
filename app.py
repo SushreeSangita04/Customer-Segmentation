@@ -37,9 +37,9 @@ if st.sidebar.button("Predict Segment"):
     # Map cluster numbers to labels
     segment_labels = {
         0: "Average Customers",
-        1: "Low Income - Low Spenders",
-        2: "High Income - High Spenders",
-        3: "High Income - Low Spenders",
+        1: "High Income - High Spenders",
+        2: "High Income - Low Spenders",
+        3: "Low Income - Low Spenders",
         4: "Low Income - High Spenders"
     }
 
